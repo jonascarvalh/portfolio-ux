@@ -1,0 +1,165 @@
+/* Base Animation Settings */
+:root {
+    --transition-duration: 0.8s;
+    --transition-ease: cubic-bezier(0.22, 1, 0.36, 1);
+    /* Custom easing for premium feel */
+}
+
+/* Keyframes */
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes scaleIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes bounce {
+
+    0%,
+    20%,
+    50%,
+    80%,
+    100% {
+        transform: translateY(0);
+    }
+
+    40% {
+        transform: translateY(-10px);
+    }
+
+    60% {
+        transform: translateY(-5px);
+    }
+}
+
+/* Utility Classes for On-Load Animations (Hero Section) */
+.animate-fade-down {
+    animation: fadeInDown 1s var(--transition-ease) forwards;
+}
+
+.animate-fade-up {
+    animation: fadeInUp 1s var(--transition-ease) forwards;
+    opacity: 0;
+    /* Starts hidden */
+    animation-delay: 0.2s;
+    /* Slight delay */
+}
+
+/* Staggered delays for hero elements */
+.delay-100 {
+    animation-delay: 0.1s;
+}
+
+.delay-200 {
+    animation-delay: 0.2s;
+}
+
+.delay-300 {
+    animation-delay: 0.3s;
+}
+
+.delay-400 {
+    animation-delay: 0.4s;
+}
+
+.delay-500 {
+    animation-delay: 0.5s;
+}
+
+/* Scroll Reveal Classes (Hidden by default, shown via JS) */
+.js .reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s var(--transition-ease);
+}
+
+.js .reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.js .reveal-left {
+    opacity: 0;
+    transform: translateX(-50px);
+    transition: all 1s var(--transition-ease);
+}
+
+.js .reveal-left.active {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.js .reveal-scale {
+    opacity: 0;
+    transform: scale(0.9);
+    transition: all 0.8s var(--transition-ease);
+}
+
+.js .reveal-scale.active {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* Specific Element Tweaks */
+.scroll-element i {
+    animation: bounce 2s infinite;
+}
+
+/* Respeita quem prefere menos movimento */
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+    .animate-fade-up {
+        opacity: 1;
+    }
+}

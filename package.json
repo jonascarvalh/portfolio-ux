@@ -1,0 +1,14 @@
+{
+  "name": "portfolio-ux",
+  "version": "1.0.0",
+  "description": "Portfólio de UX/UI design de Jonas Carvalho",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}

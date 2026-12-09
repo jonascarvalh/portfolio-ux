@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jonas Carvalho | UX/UI Designer</title>
+    <meta name="description"
+        content="Portfólio de UX/UI design de Jonas Carvalho, de São Luís (MA). Veja o case Cena MA: da pesquisa com músicos locais ao protótipo mobile em alta fidelidade.">
+    <meta name="author" content="Jonas Carvalho">
+    <meta name="theme-color" content="#3E70DD">
+
+    <meta property="og:type" content="profile">
+    <meta property="og:site_name" content="Jonas Carvalho">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:title" content="Jonas Carvalho | UX/UI Designer">
+    <meta property="og:description"
+        content="Portfólio de UX/UI design: processo, decisões e solução do case Cena MA.">
+    <meta property="og:image" content="images/cena-hero.webp">
+
+    <link rel="icon" href="images/favicon.png" type="image/png">
+    <link rel="apple-touch-icon" href="images/favicon.png">
+
+    <script>document.documentElement.classList.add('js');</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/animation.css">
+    <script defer src="scripts/site.js"></script>
+</head>
+
+<body>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+        <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></symbol>
+        <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14" /><path d="m19 12-7 7-7-7" /></symbol>
+        <symbol id="i-external" viewBox="0 0 24 24"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></symbol>
+        <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" /><circle cx="12" cy="10" r="3" /></symbol>
+        <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" /><rect width="4" height="12" x="2" y="9" /><circle cx="4" cy="4" r="2" /></symbol>
+        <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /><path d="m8 12 3 3 5-6" /></symbol>
+    </svg>
+
+    <a class="skip-link" href="#projects">Pular para os projetos</a>
+
+    <div class="container">
+        <nav class="navbar" aria-label="Principal">
+            <div class="navbar-container poppins-medium">
+                <button class="hamburger" type="button" aria-label="Abrir menu" aria-expanded="false"
+                    aria-controls="menu">
+                    <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+                </button>
+                <ul class="navbar-menu" id="menu">
+                    <li><a href="#" aria-current="page">Home</a></li>
+                    <li><a href="#projects">Projetos</a></li>
+                    <li><a href="#trilha">Trilha</a></li>
+                    <li><a href="#about">Sobre mim</a></li>
+                    <li><a href="#contact">Contato</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <header class="container">
+            <div class="header-container">
+                <h1 class="poppins-bold text-primary name-title animate-fade-down">Jonas Carvalho</h1>
+                <h2 class="poppins-semibold text-secondary animate-fade-down delay-200">UX/UI Designer</h2>
+                <p class="hero-lead animate-fade-up delay-200">Começo pelas pessoas: escuto, entendo o problema e só
+                    depois desenho a solução.</p>
+
+                <div class="hero-actions animate-fade-up delay-300">
+                    <a class="button-primary" href="cena-ma.html">
+                        Ver case Cena MA
+                        <svg class="icon" aria-hidden="true">
+                            <use href="#i-arrow-right" />
+                        </svg>
+                    </a>
+                    <a class="button-outline" href="#contact">
+                        <svg class="icon" aria-hidden="true">
+                            <use href="#i-mail" />
+                        </svg>
+                        Contato
+                    </a>
+                </div>
+                <div class="circle-links animate-fade-up delay-400">
+                    <a class="circle" target="_blank" rel="noopener noreferrer"
+                        href="https://www.linkedin.com/in/jonas-carvalho-063a1b247/"
+                        aria-label="LinkedIn de Jonas Carvalho">
+                        <svg class="icon" aria-hidden="true">
+                            <use href="#i-linkedin" />
+                        </svg>
+                    </a>
+                    <a class="circle" href="mailto:jonascarvalhodev@gmail.com" aria-label="Enviar e-mail">
+                        <svg class="icon" aria-hidden="true">
+                            <use href="#i-mail" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <a href="#projects" class="scroll-element poppins-regular animate-fade-up delay-500">
+                <svg class="icon" aria-hidden="true">
+                    <use href="#i-arrow-down" />
+                </svg>
+                <span>Role para baixo</span>
+            </a>
+        </header>
+
+        <main>
+            <!-- PROJETOS -->
+            <section class="container" id="projects">
+                <div class="projects-container reveal">
+                    <h2 class="poppins-bold title">Projetos</h2>
+                    <h3 class="poppins-semibold subtitle">Cases da Trilha de UX Design</h3>
+
+                    <article class="card-project reveal-scale">
+                        <a class="project-thumb" href="cena-ma.html" tabindex="-1" aria-hidden="true">
+                            <div class="fan">
+                                <figure class="phone"><img src="images/cena/01-home.webp" width="786" height="1704"
+                                        loading="lazy" alt=""></figure>
+                                <figure class="phone"><img src="images/cena/03-perfil.webp" width="786" height="1704"
+                                        loading="lazy" alt=""></figure>
+                                <figure class="phone"><img src="images/cena/09-mural.webp" width="786" height="1704"
+                                        loading="lazy" alt=""></figure>
+                            </div>
+                        </a>
+                        <div class="project-body">
+                            <ul class="tag-list" aria-label="Áreas do projeto">
+                                <li class="tag">Pesquisa</li>
+                                <li class="tag">UX</li>
+                                <li class="tag">UI mobile</li>
+                            </ul>
+                            <h3 class="project-title">Cena MA</h3>
+                            <p class="project-tagline">A música da sua cidade.</p>
+                            <p class="project-description">Plataforma mobile para músicos locais serem encontrados por
+                                quem precisa deles. Da pesquisa com músicos do Maranhão ao protótipo em alta
+                                fidelidade.</p>
+                            <ul class="project-facts">
+                                <li><strong>6</strong><span>músicos ouvidos</span></li>
+                                <li><strong>11</strong><span>telas</span></li>
+                                <li><strong>3</strong><span>fluxos</span></li>
+                            </ul>
+                            <div class="project-links">
+                                <a class="project-link" href="cena-ma.html" aria-label="Ler o case do Cena MA">
+                                    Ler o case
+                                    <svg class="icon" aria-hidden="true">
+                                        <use href="#i-arrow-right" />
+                                    </svg>
+                                </a>
+                                <a class="project-link ghost" target="_blank" rel="noopener noreferrer"
+                                    href="https://www.figma.com/design/yTzGi9iEWk8CaPj97SKznv/cena?node-id=3-20"
+                                    aria-label="Abrir o protótipo do Cena MA no Figma (nova aba)">
+                                    Protótipo no Figma
+                                    <svg class="icon" aria-hidden="true">
+                                        <use href="#i-external" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <div class="project-cta reveal-scale">
+                        <h3 class="project-cta-title">Vamos conversar sobre design?</h3>
+                        <p class="project-cta-text">Quer falar sobre o case, trocar ideias sobre UX ou conversar sobre
+                            uma oportunidade? Me escreva.</p>
+                        <a class="project-cta-button" href="#contact">
+                            Entrar em contato
+                            <svg class="icon" aria-hidden="true">
+                                <use href="#i-arrow-right" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TRILHA -->
+            <section class="container" id="trilha">
+                <div class="experience-container reveal">
+                    <h2 class="poppins-bold title">Minha jornada na Trilha</h2>
+                    <h3 class="poppins-semibold subtitle">Do problema ao protótipo</h3>
+                    <p class="timeline-intro">Trilhas Inova · Trilha de UX Design • Cultura</p>
+
+                    <div class="timeline-daisy">
+                        <div class="timeline-start">
+                            <time class="timeline-date">Desafio 02 · out. 2026</time>
+                            <div class="timeline-title">Descobrir: a pesquisa</div>
+                            <div class="timeline-desc">Em dupla com Wilma Silva dos Santos, ouvimos 6 músicos
+                                independentes de São Luís e Caxias para entender como encontram trabalho e o que os
+                                impede de serem encontrados. Saíram daí descobertas, duas personas e uma pergunta de
+                                design.</div>
+                        </div>
+                        <div class="timeline-middle">
+                            <svg class="icon timeline-circle" aria-hidden="true">
+                                <use href="#i-check" />
+                            </svg>
+                        </div>
+                        <div></div>
+
+                        <div></div>
+                        <div class="timeline-middle">
+                            <svg class="icon timeline-circle" aria-hidden="true">
+                                <use href="#i-check" />
+                            </svg>
+                        </div>
+                        <div class="timeline-end">
+                            <time class="timeline-date">Desafio 03</time>
+                            <div class="timeline-title">Criar: o Cena MA</div>
+                            <div class="timeline-desc">Em uma equipe de quatro pessoas, transformamos as descobertas em
+                                escopo, requisitos e um protótipo mobile de alta fidelidade: 11 telas em 3 fluxos. Fiquei
+                                com o protótipo e o planejamento, junto com Victor Moreira.</div>
+                        </div>
+
+                        <div class="timeline-start">
+                            <time class="timeline-date">Desafio final</time>
+                            <div class="timeline-title">Contar: este portfólio</div>
+                            <div class="timeline-desc">Reunir a jornada em um só lugar, mostrando não só as telas
+                                finais, mas o problema, as pessoas, as decisões e o que fica para a próxima versão.
+                            </div>
+                        </div>
+                        <div class="timeline-middle">
+                            <svg class="icon timeline-circle" aria-hidden="true">
+                                <use href="#i-check" />
+                            </svg>
+                        </div>
+                        <div></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SOBRE -->
+            <section class="container" id="about">
+                <div class="about-container reveal">
+                    <h2 class="poppins-bold title">Sobre mim</h2>
+                    <h3 class="poppins-semibold subtitle">Introdução</h3>
+
+                    <div class="presentation poppins-regular">
+                        <img class="profile reveal-scale" src="images/profile.webp" width="296" height="348"
+                            alt="Foto de Jonas Carvalho" loading="lazy">
+                        <div class="presentation-texts reveal">
+                            <p class="presentation-about">
+                                Meu nome é Jonas Carvalho e sou de São Luís, no Maranhão. <br>
+                                Estou na Trilha de UX Design • Cultura do programa Trilhas Inova, onde aprendi a
+                                transformar escuta em decisões de design. <br>
+                                Acredito que uma boa interface é aquela que a pessoa entende rápido e usa sem esforço.
+                                Por isso gosto de começar pela pesquisa e de justificar cada decisão com o que as
+                                pessoas me disseram.
+                            </p>
+                            <p class="presentation-xp poppins-semibold">Como eu trabalho</p>
+                            <ul class="chips">
+                                <li class="chip">Pesquisa com usuários</li>
+                                <li class="chip">Personas</li>
+                                <li class="chip">Definição do problema</li>
+                                <li class="chip">Escopo e requisitos</li>
+                                <li class="chip">Fluxos de usuário</li>
+                                <li class="chip">UI mobile</li>
+                                <li class="chip">Protótipo no Figma</li>
+                                <li class="chip">Storytelling de projeto</li>
+                            </ul>
+                            <p class="presentation-xp poppins-semibold">O que guia minhas telas</p>
+                            <ul class="chips">
+                                <li class="chip solid">Hierarquia visual</li>
+                                <li class="chip solid">Simplicidade</li>
+                                <li class="chip solid">Legibilidade</li>
+                                <li class="chip solid">Feedback</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CONTATO -->
+            <section class="container" id="contact">
+                <div class="contact-container reveal">
+                    <h2 class="poppins-bold title">Contato</h2>
+                    <h3 class="poppins-semibold subtitle">Vamos conversar?</h3>
+
+                    <div class="divide-columns">
+                        <div class="contact-copy">
+                            <p>Se o case despertou alguma pergunta, ou se você quer trocar ideias sobre UX, pesquisa e
+                                interfaces, será um prazer conversar.</p>
+                            <div class="contact-actions">
+                                <a class="button-primary" href="mailto:jonascarvalhodev@gmail.com">
+                                    <svg class="icon" aria-hidden="true">
+                                        <use href="#i-mail" />
+                                    </svg>
+                                    Enviar e-mail
+                                </a>
+                                <a class="button-outline" target="_blank" rel="noopener noreferrer"
+                                    href="https://www.linkedin.com/in/jonas-carvalho-063a1b247/">
+                                    <svg class="icon" aria-hidden="true">
+                                        <use href="#i-linkedin" />
+                                    </svg>
+                                    LinkedIn
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="additional-info">
+                            <a class="card-info" href="mailto:jonascarvalhodev@gmail.com">
+                                <svg class="icon" aria-hidden="true">
+                                    <use href="#i-mail" />
+                                </svg>
+                                <div class="information">
+                                    <p class="info-title">E-mail</p>
+                                    <p class="info-desc">jonascarvalhodev@gmail.com</p>
+                                </div>
+                            </a>
+                            <div class="card-info">
+                                <svg class="icon" aria-hidden="true">
+                                    <use href="#i-pin" />
+                                </svg>
+                                <div class="information">
+                                    <p class="info-title">Localização</p>
+                                    <p class="info-desc">São Luís, Maranhão, Brasil</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <footer>
+        <div class="footer-container poppins-regular">
+            <p>© Jonas Carvalho, todos os direitos reservados.</p>
+            <div class="social-icons">
+                <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/jonas-carvalho-063a1b247/"
+                    aria-label="LinkedIn de Jonas Carvalho">
+                    <svg class="icon" aria-hidden="true">
+                        <use href="#i-linkedin" />
+                    </svg>
+                </a>
+                <a href="mailto:jonascarvalhodev@gmail.com" aria-label="Enviar e-mail">
+                    <svg class="icon" aria-hidden="true">
+                        <use href="#i-mail" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

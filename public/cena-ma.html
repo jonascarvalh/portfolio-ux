@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cena MA | Case de UX/UI · Jonas Carvalho</title>
+    <meta name="description"
+        content="Case Cena MA: plataforma mobile para músicos locais serem encontrados por quem precisa deles. Pesquisa com 6 músicos do Maranhão, personas, decisões de design e protótipo de alta fidelidade.">
+    <meta name="author" content="Jonas Carvalho">
+    <meta name="theme-color" content="#DA490F">
+
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Jonas Carvalho">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:title" content="Cena MA | Case de UX/UI">
+    <meta property="og:description" content="A música da sua cidade: do problema ao protótipo.">
+    <meta property="og:image" content="images/cena-hero.webp">
+
+    <link rel="icon" href="images/favicon.png" type="image/png">
+    <link rel="apple-touch-icon" href="images/favicon.png">
+
+    <script>document.documentElement.classList.add('js');</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/animation.css">
+    <link rel="stylesheet" href="styles/case.css">
+    <script defer src="scripts/site.js"></script>
+    <script defer src="scripts/case.js"></script>
+</head>
+
+<body class="case-page">
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+        <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></symbol>
+        <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7" /><path d="M19 12H5" /></symbol>
+        <symbol id="i-external" viewBox="0 0 24 24"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></symbol>
+        <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" /><rect width="4" height="12" x="2" y="9" /><circle cx="4" cy="4" r="2" /></symbol>
+        <symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" /></symbol>
+    </svg>
+
+    <a class="skip-link" href="#resumo">Pular para o conteúdo</a>
+
+    <div class="container">
+        <nav class="navbar" aria-label="Principal">
+            <div class="navbar-container poppins-medium">
+                <button class="hamburger" type="button" aria-label="Abrir menu" aria-expanded="false"
+                    aria-controls="menu">
+                    <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+                </button>
+                <ul class="navbar-menu" id="menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#projects" aria-current="page">Projetos</a></li>
+                    <li><a href="index.html#trilha">Trilha</a></li>
+                    <li><a href="index.html#about">Sobre mim</a></li>
+                    <li><a href="index.html#contact">Contato</a></li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+
+    <div class="subnav">
+        <nav class="subnav-inner" aria-label="Seções do case">
+            <a href="#resumo">Resumo</a>
+            <a href="#contexto">Contexto</a>
+            <a href="#descobertas">Descobertas</a>
+            <a href="#personas">Personas</a>
+            <a href="#problema">Problema</a>
+            <a href="#escopo">Escopo</a>
+            <a href="#solucao">Solução</a>
+            <a href="#principios">Princípios</a>
+            <a href="#decisoes">Decisões</a>
+            <a href="#resultado">Resultado</a>
+        </nav>
+        <div class="progress" aria-hidden="true"></div>
+    </div>
+
+    <main class="wide">
+        <!-- HERO -->
+        <header class="case-hero">
+            <div>
+                <span class="eyebrow animate-fade-down">Case · 3º Desafio · Trilha UX Design • Cultura</span>
+                <h1 class="case-title animate-fade-down delay-100">Cena MA</h1>
+                <p class="case-subtitle animate-fade-down delay-200">A música da sua cidade.</p>
+                <p class="case-lead animate-fade-up delay-300">Plataforma mobile para músicos locais serem encontrados
+                    por quem precisa deles. Da escuta de 6 músicos do Maranhão ao protótipo em alta fidelidade.</p>
+            </div>
+            <div class="case-photo animate-fade-up delay-300">
+                <img src="images/cena-hero.webp" width="810" height="1080"
+                    alt="Violonista tocando em uma rua de pedras ao pôr do sol, em um casario colonial">
+            </div>
+        </header>
+
+        <dl class="meta reveal">
+            <div>
+                <dt>Contexto</dt>
+                <dd>Trilhas Inova · UX Design • Cultura</dd>
+            </div>
+            <div>
+                <dt>Meu papel</dt>
+                <dd>Pesquisa, planejamento e protótipo</dd>
+            </div>
+            <div>
+                <dt>Equipe</dt>
+                <dd>4 pessoas (pesquisa feita em dupla)</dd>
+            </div>
+            <div>
+                <dt>Entrega</dt>
+                <dd>Protótipo mobile em alta fidelidade, no Figma</dd>
+            </div>
+        </dl>
+
+        <!-- 01 RESUMO -->
+        <section class="case-section" id="resumo">
+            <header class="case-head reveal">
+                <span class="eyebrow">01 · Resumo</span>
+                <h2>O case em <em>30 segundos</em></h2>
+                <p class="lead">A história inteira em cinco passos. O resto da página mostra a evidência por trás de
+                    cada um.</p>
+            </header>
+            <ol class="steps reveal">
+                <li>
+                    <h3>O problema</h3>
+                    <p>Músicos independentes dependem de indicação para trabalhar. As redes sociais não ligam quem toca
+                        a quem precisa de música na mesma cidade.</p>
+                </li>
+                <li>
+                    <h3>Quem sofre com isso</h3>
+                    <p>Músicos de São Luís e Caxias, como o Rafael (28 anos), e quem procura músicos e professores por
+                        perto.</p>
+                </li>
+                <li>
+                    <h3>O que fizemos</h3>
+                    <p>Pesquisamos, definimos problema, escopo e requisitos e desenhamos um app mobile de busca, perfil
+                        e mural.</p>
+                </li>
+                <li>
+                    <h3>Por quê</h3>
+                    <p>WhatsApp para contato, áudio completo no perfil e foco no encontro local. Cada decisão aponta
+                        para uma evidência.</p>
+                </li>
+                <li>
+                    <h3>Resultado</h3>
+                    <p>Protótipo de 11 telas em 3 fluxos, com retorno positivo sobre clareza e facilidade. Próximo
+                        passo: testar com músicos e contratantes.</p>
+                </li>
+            </ol>
+        </section>
+
+        <!-- 02 CONTEXTO -->
+        <section class="case-section" id="contexto">
+            <header class="case-head reveal">
+                <span class="eyebrow">02 · Contexto e pesquisa</span>
+                <h2>Música e oportunidades <em>no Maranhão</em></h2>
+            </header>
+            <div class="split">
+                <div class="prose reveal">
+                    <p><strong>Por que esse público.</strong> A cena musical local é grande, mas a divulgação acontece
+                        no boca a boca e em redes sociais genéricas. Queríamos entender o que isso custa para quem vive
+                        de música.</p>
+                    <p><strong>O que queríamos descobrir.</strong> Como esses músicos divulgam o trabalho, onde
+                        encontram oportunidades e quais barreiras enfrentam nesse caminho.</p>
+                    <div class="big-stats">
+                        <div class="big-stat"><strong>6</strong><span>músicos participaram</span></div>
+                        <div class="big-stat"><strong>4</strong><span>com mais de 10 anos<br>de carreira</span></div>
+                    </div>
+                </div>
+                <div class="rounded-photo reveal-scale">
+                    <img src="images/cena-estudio.webp" width="720" height="720" loading="lazy"
+                        alt="Estúdio caseiro com teclado, violão, microfone e um caderno sobre a mesa">
+                </div>
+            </div>
+            <ul class="q-list reveal">
+                <li><b>Método</b><span>Questionário online com 10 perguntas abertas (5 respostas) e 1 relato guiado
+                        pelo mesmo roteiro.</span></li>
+                <li><b>Quem</b><span>Músicos independentes: instrumentistas, cantores, compositores e professores. 5
+                        de São Luís, 1 de Caxias; 2 atuam entre 4 e 10 anos.</span></li>
+                <li><b>Temas</b><span>Canais de trabalho, divulgação, ferramentas já usadas e o que mudariam.</span>
+                </li>
+                <li><b>Privacidade</b><span>Participantes anonimizados como P1 a P6. Pesquisa feita em outubro de
+                        2026, em dupla com Wilma Silva dos Santos.</span></li>
+            </ul>
+        </section>
+
+        <!-- 03 DESCOBERTAS -->
+        <section class="case-section" id="descobertas">
+            <header class="case-head reveal">
+                <span class="eyebrow">03 · Descobertas</span>
+                <h2>O que a pesquisa <em>revelou</em></h2>
+                <p class="lead">Quatro destaques das respostas dos 6 músicos participantes.</p>
+            </header>
+            <div class="finds">
+                <article class="find hero reveal-scale">
+                    <div class="num">5 de 6</div>
+                    <div class="dots" role="img" aria-label="5 de 6 pessoas"><i class="on"></i><i class="on"></i><i
+                            class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+                    <h3>O trabalho chega por indicação</h3>
+                    <p>Amigos, cerimonialistas, donos de bares e produtores. Quem está fora desse círculo tem
+                        dificuldade de entrar.</p>
+                    <blockquote>“Se você não conhece as pessoas certas, fica difícil encontrar trabalho.” — P4
+                    </blockquote>
+                </article>
+                <article class="find reveal-scale delay-200">
+                    <div class="num">6 de 6</div>
+                    <div class="dots" role="img" aria-label="6 de 6 pessoas"><i class="on"></i><i class="on"></i><i
+                            class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+                    <h3>As redes são a vitrine, mas têm alcance curto</h3>
+                    <p>Todos divulgam nas redes, mas começar do zero demora e os vídeos curtos não reproduzem bem o som
+                        do instrumento.</p>
+                    <blockquote>“Instagram, lá é meio que meu portfólio.” — P4</blockquote>
+                </article>
+                <article class="find reveal-scale delay-300">
+                    <div class="num">2 de 6</div>
+                    <div class="dots" role="img" aria-label="2 de 6 pessoas"><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i></div>
+                    <h3>Pedem, sem que a gente perguntasse, um espaço local</h3>
+                    <p>Um lugar para achar músicos da própria cidade, por instrumento e disponibilidade, que aproxime
+                        músicos, contratantes e alunos.</p>
+                    <blockquote>“Como um Spotify, só que voltado pro público local.” — P4</blockquote>
+                </article>
+                <article class="find reveal-scale delay-400">
+                    <div class="num">3 de 6</div>
+                    <div class="dots" role="img" aria-label="3 de 6 pessoas"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+                    <h3>A classe se sente desunida e desvalorizada</h3>
+                    <p>Pedem mais união (ordem, cooperativa ou sindicato), citam cachês baixos e poucas oportunidades em
+                        eventos públicos.</p>
+                    <blockquote>“A classe musical na cidade é muito desunida.” — P3</blockquote>
+                </article>
+            </div>
+            <p class="insight reveal"><b>Insight de UX:</b> existem músicos disponíveis e pessoas precisando deles na
+                mesma cidade, às vezes no mesmo bairro, mas nenhum canal coloca os dois em contato.</p>
+        </section>
+
+        <!-- 04 PERSONAS -->
+        <section class="case-section" id="personas">
+            <header class="case-head reveal">
+                <span class="eyebrow">04 · Usuários</span>
+                <h2>Quem está por trás <em>da música</em></h2>
+                <p class="lead">Dois perfis que apareceram nas respostas. Eles guiaram o que entrou, e o que ficou
+                    de fora, na primeira versão.</p>
+            </header>
+            <div class="personas">
+                <article class="persona alt reveal-scale">
+                    <div class="persona-top">
+                        <div class="avatar" aria-hidden="true">RM</div>
+                        <div>
+                            <h3>Rafael Mendes, 28</h3>
+                            <p>Pianista e professor de música · São Luís<br>6 anos de carreira</p>
+                        </div>
+                    </div>
+                    <blockquote>“Tem gente no meu bairro procurando músico e nem sabe que eu existo.”</blockquote>
+                    <div class="persona-grid">
+                        <div>
+                            <h4>Perfil e objetivos</h4>
+                            <ul>
+                                <li>Ter agenda fixa de eventos e alunos</li>
+                                <li>Crescer sem depender de “panelinha”</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4>Necessidades</h4>
+                            <ul>
+                                <li>Ser encontrado por quem está perto</li>
+                                <li>Mostrar o som com fidelidade</li>
+                                <li>Achar parceiros para formações</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4>Comportamentos</h4>
+                            <ul>
+                                <li>Usa o Instagram como portfólio</li>
+                                <li>Posta vídeos tocando</li>
+                                <li>Ensaia com outros músicos para ser visto</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4>Dificuldades</h4>
+                            <ul>
+                                <li>Começou do zero e tem pouco público</li>
+                                <li>Reels curtos com áudio comprimido</li>
+                                <li>Não acha um flautista disponível</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <p class="source">Baseada em P4 e P6</p>
+                </article>
+
+                <article class="persona reveal-scale delay-200">
+                    <div class="persona-top">
+                        <div class="avatar" aria-hidden="true">MR</div>
+                        <div>
+                            <h3>Marcos Ribeiro, 52</h3>
+                            <p>Cantor e compositor · São Luís<br>Mais de 25 anos de carreira</p>
+                        </div>
+                    </div>
+                    <blockquote>“Trabalho tem, mas chega sempre pelos mesmos contatos e o cachê não acompanha.”
+                    </blockquote>
+                    <div class="persona-grid">
+                        <div>
+                            <h4>Perfil e objetivos</h4>
+                            <ul>
+                                <li>Manter a agenda cheia</li>
+                                <li>Ser mais valorizado pelo trabalho</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4>Necessidades</h4>
+                            <ul>
+                                <li>Cachê justo</li>
+                                <li>Mais oportunidades, inclusive públicas</li>
+                                <li>Uma classe mais unida</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4>Comportamentos</h4>
+                            <ul>
+                                <li>Fecha shows com bares, cerimoniais e produtores</li>
+                                <li>Participa de grupos de músicos e eventos</li>
+                                <li>Já divulgou em rádio e TV</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4>Dificuldades</h4>
+                            <ul>
+                                <li>Cachês baixos</li>
+                                <li>Pouco domínio de marketing digital</li>
+                                <li>O mercado migrou para as redes</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <p class="source">Baseada em P1, P2, P3 e P5</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- 05 PROBLEMA -->
+        <section class="case-section" id="problema">
+            <header class="case-head reveal">
+                <span class="eyebrow">05 · Definição</span>
+                <h2>O talento está perto.<br><em>A oportunidade, nem sempre.</em></h2>
+            </header>
+            <div class="pair reveal">
+                <div class="card ink">
+                    <small>O problema</small>
+                    <strong>A indicação mantém as oportunidades em círculos fechados.</strong>
+                </div>
+                <svg class="icon arrow" aria-hidden="true">
+                    <use href="#i-arrow-right" />
+                </svg>
+                <div class="card cena">
+                    <small>A oportunidade</small>
+                    <strong>Conectar o músico a quem precisa dele na mesma cidade.</strong>
+                </div>
+            </div>
+            <div class="prose narrow reveal" style="margin-top:1.5rem">
+                <p><strong>Quem é afetado.</strong> Músicos independentes, sobretudo quem está começando, como o
+                    Rafael. Também quem procura um músico ou professor na região e não sabe a quem recorrer.</p>
+                <p><strong>Consequência.</strong> Menos trabalho para quem tem talento e não tem contatos, e
+                    contratantes sem opções. As redes sociais não fazem essa conexão local de forma direta.</p>
+            </div>
+
+            <h3 class="sub">Como a pesquisa levou a isso</h3>
+            <ul class="evidence reveal">
+                <li><b>5/6</b>encontram trabalho principalmente por indicação</li>
+                <li><b>6/6</b>dependem das redes sociais, mas relatam alcance curto ou demorado</li>
+                <li><b>2/6</b>sugeriram, sem que a gente perguntasse, uma plataforma de música local</li>
+                <li><b>P6</b>contou que há contratantes no mesmo bairro que não sabem que existem músicos ali</li>
+            </ul>
+            <div class="hmw reveal">
+                <span class="label">Como poderíamos…</span>
+                <p>…ajudar músicos locais a serem encontrados por quem precisa deles na mesma cidade, sem depender de
+                    indicação?</p>
+            </div>
+        </section>
+
+        <!-- 06 ESCOPO -->
+        <section class="case-section" id="escopo">
+            <header class="case-head reveal">
+                <span class="eyebrow">06 · Escopo e requisitos</span>
+                <h2>Definindo <em>a solução</em></h2>
+                <p class="lead">Decidir o que não entra foi tão importante quanto decidir o que entra.</p>
+            </header>
+            <div class="scope">
+                <div class="card objective reveal">
+                    <span class="label">Objetivo</span>
+                    <p style="margin-top:0.4rem;line-height:1.65">Cena MA: tornar músicos locais fáceis de encontrar e
+                        de contatar por contratantes e alunos da região. <b>Público principal:</b> músicos independentes
+                        de São Luís e Caxias. <b>Secundário (a validar):</b> cerimoniais, bares, produtores e quem
+                        procura aulas.</p>
+                </div>
+                <div class="card in reveal">
+                    <span class="label">Faz parte da primeira versão</span>
+                    <ul>
+                        <li>Perfil profissional com áudio e vídeo</li>
+                        <li>Busca por cidade, bairro, instrumento e serviço</li>
+                        <li>Selo de disponibilidade para eventos e aulas</li>
+                        <li>Mural de oportunidades (shows, substituições, aulas)</li>
+                        <li>Contato direto pelo WhatsApp</li>
+                    </ul>
+                </div>
+                <div class="card out reveal delay-200">
+                    <span class="label" style="color:var(--ink-soft)">Fica de fora nesta versão</span>
+                    <ul>
+                        <li>Pagamentos e negociação de cachê <span>Exigem confiança na plataforma antes.</span></li>
+                        <li>Organização da classe (cooperativa, sindicato) <span>Um app sozinho não resolve.</span>
+                        </li>
+                        <li>Editais e eventos públicos <span>Dependem do poder público.</span></li>
+                        <li>Feed, seguidores e lives <span>As redes que já usam cobrem isso.</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3 class="sub">Da escuta à função</h3>
+            <p class="prose narrow" style="margin:-0.5rem 0 1.25rem"><span>Cada descoberta deve sustentar uma decisão de
+                    produto.</span></p>
+            <div class="map-heads label"><span>Evidência da pesquisa</span><span></span><span>Função no Cena MA</span></div>
+            <ul class="map reveal">
+                <li><span class="from">Contratantes no mesmo bairro não encontram músicos (P6)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-right" /></svg><span class="to">Busca por cidade e instrumento</span></li>
+                <li><span class="from">Reels curtos deixam o som do piano infiel (P6)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-right" /></svg><span class="to">Perfil com áudio do músico</span></li>
+                <li><span class="from">Difícil achar um flautista disponível para um evento (P6)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-right" /></svg><span class="to">Disponibilidade no perfil</span></li>
+                <li><span class="from">A negociação já acontece no WhatsApp (P1, P3, P6)</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-right" /></svg><span class="to">Contato direto pelo WhatsApp</span></li>
+            </ul>
+
+            <details class="req reveal">
+                <summary>Ver todos os requisitos (RF01 a RNF)</summary>
+                <table class="req-table">
+                    <thead>
+                        <tr><th>ID</th><th>Requisito</th><th>Necessidade identificada na pesquisa</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>RF01</td><td>Perfil profissional<small>Instrumentos, serviços, cidade, bairro e experiência</small></td><td>Hoje o Instagram faz papel de portfólio, mas não foi pensado para contratação (P4 · 6 de 6 divulgam em redes)</td></tr>
+                        <tr><td>RF02</td><td>Mídia sem limite curto<small>Links de YouTube ou SoundCloud incorporados ao perfil</small></td><td>Os Reels são curtos e o som do piano não fica fiel nos vídeos (P6)</td></tr>
+                        <tr><td>RF03</td><td>Busca local com filtros<small>Por cidade, bairro, instrumento e serviço (show, aula, acompanhamento)</small></td><td>Há contratantes no mesmo bairro que não encontram os músicos (P6; “Spotify local”, P4)</td></tr>
+                        <tr><td>RF04</td><td>Disponibilidade<small>Selo “disponível para eventos” ou “aceitando alunos”</small></td><td>É difícil achar músicos disponíveis, como um flautista para um evento (P6)</td></tr>
+                        <tr><td>RF05</td><td>Mural de oportunidades<small>Contratantes e músicos publicam vagas e substituições</small></td><td>O trabalho fica restrito a quem tem contatos, as “panelinhas” (5 de 6 dependem de indicação)</td></tr>
+                        <tr><td>RF06</td><td>Contato direto<small>Botão de WhatsApp no perfil e no anúncio</small></td><td>A negociação já acontece na conversa e em grupos de WhatsApp (P1, P3, P6)</td></tr>
+                        <tr><td>RNF</td><td>Mobile e simples<small>Cadastro curto e linguagem sem jargão</small></td><td>Tudo acontece no celular, e parte do público tem pouca familiaridade com marketing digital (P1, P3)</td></tr>
+                    </tbody>
+                </table>
+            </details>
+        </section>
+
+        <!-- 07 SOLUÇÃO -->
+        <section class="case-section" id="solucao">
+            <header class="case-head reveal">
+                <span class="eyebrow">07 · Solução</span>
+                <h2>Crie o perfil uma vez.<br><em>Seja encontrado na sua cidade.</em></h2>
+                <p class="lead">Uma plataforma mobile para aproximar músicos locais de quem procura música, sem
+                    precisar de indicação.</p>
+            </header>
+
+            <div class="solution-banner">
+                <div class="card peach journey reveal">
+                    <span class="label">Para o Rafael (músico)</span>
+                    <ol>
+                        <li>Cria o perfil com vídeos e áudio do piano</li>
+                        <li>Marca que está disponível para eventos e aulas</li>
+                        <li>Recebe contatos de quem mora perto</li>
+                    </ol>
+                </div>
+                <div class="card journey reveal delay-200">
+                    <span class="label">Para quem contrata</span>
+                    <ol>
+                        <li>Busca “flauta · Caxias”</li>
+                        <li>Ouve o músico e confere a disponibilidade</li>
+                        <li>Chama direto no WhatsApp</li>
+                    </ol>
+                </div>
+            </div>
+            <p class="tagline reveal">Menos barreiras. Mais encontros.</p>
+
+            <!-- Fluxo 1 -->
+            <div class="flow">
+                <div class="flow-head reveal">
+                    <h3>Da busca ao contato</h3>
+                    <p>Encontrar → conhecer → conversar</p>
+                </div>
+                <div class="screens" tabindex="0" aria-label="Telas do fluxo Da busca ao contato (role para o lado)">
+                    <div class="screen">
+                        <figure class="phone"><button type="button" data-caption="01 · Home e busca" aria-label="Ampliar tela Home e busca"><img src="images/cena/01-home.webp" width="786" height="1704" loading="lazy" alt="Tela inicial do Cena MA com busca por instrumento e cidade, atalhos, um card de músico e o banner do mural"></button></figure>
+                        <div><h4><span>01</span>Home e busca</h4><p>A busca por instrumento e cidade abre o app, com atalhos (Eventos, Aulas, Hoje) e o mural de oportunidades em destaque.</p></div>
+                    </div>
+                    <div class="screen">
+                        <figure class="phone"><button type="button" data-caption="02 · Resultados da busca" aria-label="Ampliar tela Resultados da busca"><img src="images/cena/02-resultados.webp" width="786" height="1704" loading="lazy" alt="Lista de músicos encontrados para flauta em Caxias, com filtros de bairro, serviço e disponibilidade"></button></figure>
+                        <div><h4><span>02</span>Resultados</h4><p>Filtros por bairro, serviço e disponibilidade. Cada card já traz selo, duração do áudio e o botão de WhatsApp.</p></div>
+                    </div>
+                    <div class="screen">
+                        <figure class="phone"><button type="button" data-caption="03 · Perfil do músico" aria-label="Ampliar tela Perfil do músico"><img src="images/cena/03-perfil.webp" width="786" height="1704" loading="lazy" alt="Perfil de Larissa Sousa, flautista de Caxias, com player de áudio, vídeo embutido e botão fixo de WhatsApp"></button></figure>
+                        <div><h4><span>03</span>Perfil + áudio</h4><p>Áudio e vídeo completos para ouvir antes de chamar, e o contato fixo no rodapé, sempre ao alcance do polegar.</p></div>
+                    </div>
+                    <div class="screen exit">
+                        <div class="exit-card">
+                            <svg class="icon" aria-hidden="true"><use href="#i-chat" /></svg>
+                            <b>Abre o WhatsApp com a conversa pronta</b>
+                            <span>Fim do caminho: quem contrata fala direto com o músico.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fluxo 2 -->
+            <div class="flow">
+                <div class="flow-head reveal">
+                    <h3>Entrar na cena</h3>
+                    <p>Cadastro do músico: 3 passos até o perfil pronto</p>
+                </div>
+                <div class="screens" tabindex="0" aria-label="Telas do fluxo Entrar na cena (role para o lado)">
+                    <div class="screen">
+                        <figure class="phone"><button type="button" data-caption="04 · Boas-vindas" aria-label="Ampliar tela Boas-vindas"><img src="images/cena/04-boas-vindas.webp" width="786" height="1704" loading="lazy" alt="Tela de boas-vindas com a marca Cena MA, o texto A música da sua cidade e três botões"></button></figure>
+                        <div><h4><span>04</span>Boas-vindas</h4><p>Duas portas claras desde o início: “Quero ser encontrado” e “Procuro um músico”.</p></div>
+                    </div>
+                    <div class="screen">
+                        <figure class="phone"><button type="button" data-caption="05 · Cadastro, passo 1" aria-label="Ampliar tela Cadastro passo 1"><img src="images/cena/05-cadastro-1.webp" width="786" height="1704" loading="lazy" alt="Cadastro passo 1 de 3, Quem é você, com campos de nome artístico, cidade, bairro e WhatsApp"></button></figure>
+                        <div><h4><span>05</span>Quem é você?</h4><p>Só o essencial para ser encontrado. Cada campo explica por que está ali: “É por aqui que vão te chamar”.</p></div>
+                    </div>
+                    <div class="screen">
+                        <figure class="phone"><button type="button" data-caption="06 · Cadastro, passo 2" aria-label="Ampliar tela Cadastro passo 2"><img src="images/cena/06-cadastro-2.webp" width="786" height="1704" loading="lazy" alt="Cadastro passo 2 de 3, O que você faz, com instrumentos e serviços em chips selecionáveis"></button></figure>
+                        <div><h4><span>06</span>O que você faz?</h4><p>Instrumentos e serviços em chips de um toque, sem digitar. Quem busca usa esses mesmos termos nos filtros.</p></div>
+                    </div>
+                    <div class="screen">
+                        <figure class="phone"><button type="button" data-caption="07 · Cadastro, passo 3" aria-label="Ampliar tela Cadastro passo 3"><img src="images/cena/07-cadastro-3.webp" width="786" height="1704" loading="lazy" alt="Cadastro passo 3 de 3, Mostre seu som, com campo de link, prévia de áudio e chaves de disponibilidade"></button></figure>
+                        <div><h4><span>07</span>Mostre seu som</h4><p>Link do YouTube ou SoundCloud com prévia na hora, e as chaves de disponibilidade antes de publicar.</p></div>
+                    </div>
+                    <div class="screen">
+                        <figure class="phone"><button type="button" data-caption="08 · Meu perfil" aria-label="Ampliar tela Meu perfil"><img src="images/cena/08-meu-perfil.webp" width="786" height="1704" loading="lazy" alt="Tela Meu perfil de Rafael Mendes, com chaves de disponibilidade e atalhos para editar perfil e mídias"></button></figure>
+                        <div><h4><span>08</span>Meu perfil</h4><p>A disponibilidade muda com um toque, para o selo nunca ficar desatualizado.</p></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fluxo 3 -->
+            <div class="flow">
+                <div class="flow-head reveal">
+                    <h3>Mural de oportunidades</h3>
+                    <p>Ver, explorar e publicar</p>
+                </div>
+                <div class="screens" tabindex="0" aria-label="Telas do fluxo Mural de oportunidades (role para o lado)">
+                    <div class="screen">
+                        <figure class="phone"><button type="button" data-caption="09 · Mural de oportunidades" aria-label="Ampliar tela Mural de oportunidades"><img src="images/cena/09-mural.webp" width="786" height="1704" loading="lazy" alt="Mural de oportunidades com filtros por tipo e dois cards, um show e uma substituição"></button></figure>
+                        <div><h4><span>09</span>Ver oportunidades</h4><p>Vagas filtráveis por tipo (show, substituição, aula), com WhatsApp direto no card.</p></div>
+                    </div>
+                    <div class="screen">
+                        <figure class="phone"><button type="button" data-caption="10 · Detalhe da oportunidade" aria-label="Ampliar tela Detalhe da oportunidade"><img src="images/cena/10-detalhe.webp" width="786" height="1704" loading="lazy" alt="Detalhe de uma oportunidade: casamento procura pianista e flautista, com local, data, quem publicou e botão de WhatsApp"></button></figure>
+                        <div><h4><span>10</span>Abrir detalhe</h4><p>Local, data, quem publicou e quem procuram, com o contato fixo no rodapé.</p></div>
+                    </div>
+                    <div class="screen">
+                        <figure class="phone"><button type="button" data-caption="11 · Publicar oportunidade" aria-label="Ampliar tela Publicar oportunidade"><img src="images/cena/11-publicar.webp" width="786" height="1704" loading="lazy" alt="Formulário Nova oportunidade com campos de tipo, título, cidade, data e descrição"></button></figure>
+                        <div><h4><span>11</span>Publicar nova</h4><p>Formulário curto: tipo, título, cidade, data e descrição opcional. “Seja direto: o que você precisa?”</p></div>
+                    </div>
+                </div>
+                <p class="screens-hint">Toque em uma tela para ampliar.</p>
+            </div>
+
+            <!-- Sistema visual -->
+            <h3 class="sub">Sistema visual</h3>
+            <p class="prose narrow" style="margin:-0.5rem 0 1.25rem"><span>Quente, legível e familiar: cores da terra e do
+                    pôr do sol maranhense, com o verde do WhatsApp reservado para a ação de contato.</span></p>
+            <ul class="swatches reveal">
+                <li><div class="chipc" style="background:#DA490F"></div><div><b>Laranja Cena</b><code>#DA490F</code><small>Ação principal</small></div></li>
+                <li><div class="chipc" style="background:#1B1A3B"></div><div><b>Azul-noite</b><code>#1B1A3B</code><small>Títulos e seleção</small></div></li>
+                <li><div class="chipc" style="background:#FFF7F1"></div><div><b>Creme</b><code>#FFF7F1</code><small>Fundo</small></div></li>
+                <li><div class="chipc" style="background:#FFE8DB"></div><div><b>Pêssego</b><code>#FFE8DB</code><small>Destaques suaves</small></div></li>
+                <li><div class="chipc" style="background:#1E7B35"></div><div><b>Verde</b><code>#1E7B35</code><small>WhatsApp e “disponível”</small></div></li>
+                <li><div class="chipc" style="background:#F4B603"></div><div><b>Amarelo</b><code>#F4B603</code><small>Ponto da marca</small></div></li>
+            </ul>
+            <div class="type-row reveal">
+                <div class="card type-sample">
+                    <span class="label">Títulos</span>
+                    <div class="aa">Aa</div>
+                    <p><b>Poppins Bold</b>. Peso forte e forma geométrica para o usuário bater o olho e entender onde está.</p>
+                </div>
+                <div class="card type-sample">
+                    <span class="label">Texto</span>
+                    <div class="aa inter">Aa</div>
+                    <p><b>Inter</b>. Neutra e legível em tamanhos pequenos, para rótulos, apoio e informações de card.</p>
+                </div>
+            </div>
+            <ul class="components reveal" aria-label="Componentes reutilizáveis criados no Figma">
+                <li>Botão</li><li>Campo de texto</li><li>Campo de seleção</li><li>Chip</li><li>Selo de disponibilidade</li><li>Switch</li><li>Avatar</li><li>Player de áudio</li><li>Indicador de passos</li><li>Navegação inferior</li>
+            </ul>
+        </section>
+
+        <!-- 08 PRINCÍPIOS -->
+        <section class="case-section" id="principios">
+            <header class="case-head reveal">
+                <span class="eyebrow">08 · Princípios</span>
+                <h2>Princípios que dão forma <em>à experiência</em></h2>
+                <p class="lead">Quatro princípios aplicados nas telas, cada um com um retorno de usuário.</p>
+            </header>
+            <div class="principles">
+                <article class="principle reveal-scale">
+                    <div>
+                        <h3>Hierarquia visual</h3>
+                        <p>Quem está disponível e como chamar ficam em primeiro plano: selo, duração do áudio e botão verde no mesmo card.</p>
+                        <blockquote>“Bato o olho e já vejo quem está disponível perto de mim e como chamar direto no WhatsApp.”<cite>Feedback de usuário</cite></blockquote>
+                    </div>
+                    <figure class="phone"><img src="images/cena/01-home.webp" width="786" height="1704" loading="lazy" alt=""></figure>
+                </article>
+                <article class="principle reveal-scale delay-200">
+                    <div>
+                        <h3>Simplicidade</h3>
+                        <p>Cadastro em 3 passos, uma pergunta por tela e linguagem sem jargão.</p>
+                        <blockquote>“É simples de montar o perfil, mesmo para quem não mexe muito com divulgação.”<cite>Feedback de usuário</cite></blockquote>
+                    </div>
+                    <figure class="phone"><img src="images/cena/05-cadastro-1.webp" width="786" height="1704" loading="lazy" alt=""></figure>
+                </article>
+                <article class="principle reveal-scale">
+                    <div>
+                        <h3>Legibilidade</h3>
+                        <p>Títulos curtos, bom contraste e informação em camadas: tipo, título, meta e ação.</p>
+                        <blockquote>“Não tem texto enrolado; dá pra ler rápido mesmo com pressa no celular.”<cite>Feedback de usuário</cite></blockquote>
+                    </div>
+                    <figure class="phone"><img src="images/cena/09-mural.webp" width="786" height="1704" loading="lazy" alt=""></figure>
+                </article>
+                <article class="principle reveal-scale delay-200">
+                    <div>
+                        <h3>Feedback</h3>
+                        <p>Barra de passos, prévia do áudio e chaves de disponibilidade mostram onde a pessoa está e o que acontece.</p>
+                        <blockquote>“Saber em qual parte do cadastro estou e ainda poder mostrar meu som para meu contratante deixa tudo mais prático.”<cite>Feedback de usuário</cite></blockquote>
+                    </div>
+                    <figure class="phone"><img src="images/cena/07-cadastro-3.webp" width="786" height="1704" loading="lazy" alt=""></figure>
+                </article>
+            </div>
+        </section>
+
+        <!-- 09 DECISÕES -->
+        <section class="case-section" id="decisoes">
+            <header class="case-head reveal">
+                <span class="eyebrow">09 · Decisões de design</span>
+                <h2>Três apostas, <em>três evidências</em></h2>
+                <p class="lead">O que escolhemos fazer, por que, e o que decidimos deixar para depois.</p>
+            </header>
+            <div class="decisions">
+                <article class="decision reveal-scale">
+                    <span class="n">1</span>
+                    <h3>Contato pelo WhatsApp</h3>
+                    <p>O app não tenta ser o canal da conversa. Ele só abre o WhatsApp com a conversa pronta.</p>
+                    <p class="why"><b>Por quê:</b> a negociação já acontece lá (P1, P3, P6). Criar um chat novo seria uma barreira a mais.</p>
+                </article>
+                <article class="decision reveal-scale delay-200">
+                    <span class="n">2</span>
+                    <h3>Som inteiro no perfil</h3>
+                    <p>O perfil aceita link do YouTube ou SoundCloud, com player de áudio e vídeo embutido.</p>
+                    <p class="why"><b>Por quê:</b> Reels curtos comprimem o som (P6). Quem contrata precisa ouvir o músico de verdade antes de chamar.</p>
+                </article>
+                <article class="decision reveal-scale delay-400">
+                    <span class="n">3</span>
+                    <h3>Foco no encontro local</h3>
+                    <p>A primeira versão resolve o desencontro na cidade. Pagamento no app e editais ficam para depois.</p>
+                    <p class="why"><b>Por quê:</b> pagamento exige confiança que a plataforma ainda não construiu, e editais dependem do poder público.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- 10 RESULTADO -->
+        <section class="case-section" id="resultado">
+            <header class="case-head reveal">
+                <span class="eyebrow">10 · Resultado</span>
+                <h2>O que entregamos <em>e o que vem agora</em></h2>
+            </header>
+            <ul class="result-stats reveal">
+                <li><strong>11</strong><span>telas de alta fidelidade</span></li>
+                <li><strong>3</strong><span>fluxos completos: busca, cadastro e mural</span></li>
+                <li><strong>7</strong><span>requisitos, todos ligados a uma evidência</span></li>
+                <li><strong>4</strong><span>princípios aplicados, com retorno de usuário</span></li>
+            </ul>
+
+            <div class="next-grid">
+                <div class="card reveal">
+                    <h3>O que vem agora</h3>
+                    <ul>
+                        <li>Testar o protótipo com músicos e contratantes</li>
+                        <li>Ajustar busca, perfil e mural após os testes</li>
+                        <li>Avaliar pagamento e editais numa nova versão</li>
+                    </ul>
+                    <p class="limit"><b>Limite da pesquisa:</b> ouvimos só músicos. Os contratantes, o outro lado da
+                        plataforma, ainda não foram entrevistados e as hipóteses sobre eles precisam ser validadas.</p>
+                </div>
+                <div class="card peach reveal delay-200">
+                    <h3>Equipe</h3>
+                    <p class="team">Jonas Carvalho de Sousa Neto · Jose Victor Sampaio Moreira · Livya Lays Viana da
+                        Silva · Maria Eduarda Lima Salomão da Silva</p>
+                    <p class="team"><b>Pesquisa (2º desafio):</b> Jonas Carvalho e Wilma Silva dos Santos.<br>
+                        <b>Protótipo e planejamento:</b> Jonas Neto e Victor Moreira.<br>
+                        <b>Apresentação:</b> Livya Silva e Maria Eduarda Salomão.</p>
+                </div>
+            </div>
+
+            <div class="prototype-cta reveal">
+                <div>
+                    <h3>Navegue pelo protótipo</h3>
+                    <p>As 11 telas e os 3 fluxos, no Figma.</p>
+                </div>
+                <a class="btn-cena" target="_blank" rel="noopener noreferrer"
+                    href="https://www.figma.com/design/yTzGi9iEWk8CaPj97SKznv/cena?node-id=3-20">
+                    Abrir no Figma
+                    <svg class="icon" aria-hidden="true"><use href="#i-external" /></svg>
+                </a>
+            </div>
+
+            <nav class="case-footer-nav" aria-label="Navegação do case">
+                <a href="index.html#projects"><svg class="icon" aria-hidden="true"><use href="#i-arrow-left" /></svg> Voltar aos projetos</a>
+                <a href="index.html#contact">Vamos conversar <svg class="icon" aria-hidden="true"><use href="#i-arrow-right" /></svg></a>
+            </nav>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container poppins-regular">
+            <p>© Jonas Carvalho, todos os direitos reservados.</p>
+            <div class="social-icons">
+                <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/jonas-carvalho-063a1b247/"
+                    aria-label="LinkedIn de Jonas Carvalho"><svg class="icon" aria-hidden="true"><use href="#i-linkedin" /></svg></a>
+                <a href="mailto:jonascarvalhodev@gmail.com" aria-label="Enviar e-mail"><svg class="icon" aria-hidden="true"><use href="#i-mail" /></svg></a>
+            </div>
+        </div>
+    </footer>
+
+    <dialog class="lightbox" id="lightbox" aria-label="Tela ampliada">
+        <figure>
+            <div class="phone"><img src="" alt="" width="786" height="1704"></div>
+            <figcaption></figcaption>
+        </figure>
+        <button class="lightbox-close" type="button" aria-label="Fechar">✕</button>
+        <button class="lightbox-nav prev" type="button" aria-label="Tela anterior"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right" /></svg></button>
+        <button class="lightbox-nav next" type="button" aria-label="Próxima tela"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right" /></svg></button>
+    </dialog>
+</body>
+
+</html>
